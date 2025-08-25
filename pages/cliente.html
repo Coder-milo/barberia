@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendar Cita - Barbexa</title>
+  
+  <link rel="icon" type="image/png" href="../assets/img/logo2.png">
+  <link rel="stylesheet" href="../css/cliente.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <img src="../assets/img/logo2.png" alt="Barbexa">
+      <h1>Barbexa</h1>
+    </div>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Mis Citas</a>
+      <a href="#">Perfil</a>
+      <a href="#">Salir</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Formulario -->
+    <section class="form-card">
+      <h2>Agendar Cita</h2>
+      <form id="formCita" class="grid-form">
+        <div>
+          <label for="barbero">Selecciona Barbero</label>
+          <select id="barbero" required>
+            <option value="">-- Elige un barbero --</option>
+            <option value="1">Juan Pérez</option>
+            <option value="2">Carlos Gómez</option>
+            <option value="3">Luis Martínez</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="tipoCorte">Tipo de Corte</label>
+          <select id="tipoCorte" required>
+            <option value="">-- Elige un corte --</option>
+            <option value="Corte clásico">Corte clásico</option>
+            <option value="Corte moderno">Corte moderno</option>
+            <option value="Degradado">Degradado</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="fecha">Selecciona Fecha</label>
+          <input type="date" id="fecha" required>
+        </div>
+
+        <div>
+          <label for="hora">Selecciona Hora</label>
+          <input type="time" id="hora" required>
+        </div>
+
+        <div class="form-btn">
+          <button type="submit">Agendar Cita</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Lista de citas -->
+    <section class="citas-card">
+      <h2>Mis Citas</h2>
+      <div id="listaCitas" class="citas-list">
+        <!-- Aquí se mostrarán las citas agendadas -->
+        <p class="empty">Aún no tienes citas registradas.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/cliente.js"></script>
+</body>
+</html>

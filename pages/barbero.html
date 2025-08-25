@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Barbero - Barbexa</title>
+  
+  <link rel="icon" type="image/png" href="../assets/img/logo2.png">
+  <link rel="stylesheet" href="../css/barbero.css">
+  <!-- Iconos -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1><img id="logo" src="../assets/img/logo2.png" alt="">  BARBERO</h1>
+      <ul>
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+        <li><a href="barbero.html"><i class="fa-solid fa-user-tie"></i> Panel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <!-- Agenda -->
+    <div class="card">
+      <h2><i class="fa-solid fa-calendar-days"></i> Mi Agenda</h2>
+      <ul id="agenda"></ul>
+      <button onclick="cargarAgenda()">Ver Agenda</button>
+    </div>
+
+    <!-- Citas realizadas -->
+    <div class="card">
+      <h2><i class="fa-solid fa-check-circle"></i> Citas Pendientes</h2>
+      <ul id="citasPendientes"></ul>
+    </div>
+
+    <!-- Disponibilidad -->
+    <div class="card">
+      <h2><i class="fa-solid fa-clock"></i> Disponibilidad</h2>
+      <div class="form-inline">
+        <input type="text" id="horario" placeholder="Ej: Lunes 9am - 6pm">
+        <button onclick="agregarDisponibilidad()">Agregar</button>
+      </div>
+      <ul id="disponibilidad"></ul>
+    </div>
+
+    <!-- Clientes -->
+    <div class="card">
+      <h2><i class="fa-solid fa-users"></i> Clientes</h2>
+      <button onclick="verClientes()">Ver Clientes</button>
+      <ul id="clientes"></ul>
+    </div>
+
+  </div>
+
+  <script src="../js/barbero.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Administrador - Barbexa</title>
+  
+  <link rel="icon" type="image/png" href="../assets/img/logo2.png">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <h1><i class="fa-solid fa-crown"></i> Panel Administrador - Barbexa</h1>
+  </header>
+
+  <!-- NAV -->
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="usuarios"><i class="fa-solid fa-users"></i> Usuarios</button>
+    <button class="tab-btn" data-tab="servicios"><i class="fa-solid fa-scissors"></i> Servicios</button>
+    <button class="tab-btn" data-tab="citas"><i class="fa-solid fa-calendar-check"></i> Citas</button>
+    <button class="tab-btn" data-tab="reportes"><i class="fa-solid fa-chart-line"></i> Reportes</button>
+  </nav>
+
+  <!-- CONTENT -->
+  <main class="content">
+    <!-- Usuarios -->
+    <section id="usuarios" class="tab-content active">
+      <h2>Gestionar Usuarios (Barberos)</h2>
+      <form id="formUsuario" class="form-card">
+        <input type="text" id="nombreUsuario" placeholder="Nombre del barbero" required>
+        <input type="text" id="userUsuario" placeholder="Usuario" required>
+        <input type="password" id="passUsuario" placeholder="Contraseña" required>
+        <button type="submit" class="btn-primary">Agregar Usuario</button>
+      </form>
+      <ul id="listaUsuarios" class="list"></ul>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="tab-content">
+      <h2>Gestionar Servicios</h2>
+      <form id="formServicio" class="form-card">
+        <input type="text" id="nombreServicio" placeholder="Nombre del servicio" required>
+        <input type="number" id="precioServicio" placeholder="Precio" required>
+        <input type="text" id="duracionServicio" placeholder="Duración (ej: 30min)" required>
+        <input type="text" id="promoServicio" placeholder="Promoción (opcional)">
+        <button type="submit" class="btn-primary">Agregar Servicio</button>
+      </form>
+      <ul id="listaServicios" class="list"></ul>
+    </section>
+
+    <!-- Citas -->
+    <section id="citas" class="tab-content">
+      <h2>Controlar Citas</h2>
+      <ul id="listaCitas" class="list">
+        <li>
+          <span>Juan Pérez - Corte Clásico - 10:00 AM</span>
+          <div>
+            <button class="btn-success">Aprobar</button>
+            <button class="btn-danger">Cancelar</button>
+          </div>
+        </li>
+        <li>
+          <span>Ana Gómez - Corte + Barba - 11:30 AM</span>
+          <div>
+            <button class="btn-success">Aprobar</button>
+            <button class="btn-danger">Cancelar</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Reportes -->
+    <section id="reportes" class="tab-content">
+      <h2>Reportes</h2>
+      <div class="reports-grid">
+        <div class="report-card">
+          <i class="fa-solid fa-sack-dollar"></i>
+          <p>Ingresos del mes</p>
+          <strong>$2.500.000</strong>
+        </div>
+        <div class="report-card">
+          <i class="fa-solid fa-user-group"></i>
+          <p>Número de clientes</p>
+          <strong>120</strong>
+        </div>
+        <div class="report-card">
+          <i class="fa-solid fa-calendar-days"></i>
+          <p>Citas realizadas</p>
+          <strong>150</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/admin.js"></script>
+</body>
+</html>

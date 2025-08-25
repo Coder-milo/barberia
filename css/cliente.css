@@ -1,0 +1,126 @@
+/* ====== GLOBAL ====== */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+a {
+  color: #d4af37;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #000;
+  padding: 15px 30px;
+  border-bottom: 2px solid #d4af37;
+}
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.navbar img {
+  width: 40px;
+  height: 40px;
+}
+.navbar nav a {
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+/* ====== CONTAINER ====== */
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* ====== FORM CARD ====== */
+.form-card, .citas-card {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+
+.grid-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.grid-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.grid-form select,
+.grid-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #222;
+  color: #fff;
+}
+
+.form-btn {
+  grid-column: span 2;
+  text-align: center;
+}
+
+.form-btn button {
+  padding: 12px 30px;
+  background: #d4af37;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #000;
+  transition: 0.3s;
+}
+.form-btn button:hover {
+  background: #b89329;
+}
+
+/* ====== LISTA DE CITAS ====== */
+.citas-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.citas-list .cita {
+  background: #222;
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 5px solid #d4af37;
+}
+.citas-list .cita p {
+  margin: 5px 0;
+}
+.citas-list .empty {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
